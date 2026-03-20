@@ -1,11 +1,23 @@
-<div align="center">
+# Vantage Hair Studio - Vercel Deployment Guide
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+This project is optimized for deployment on Vercel as a React Single Page Application (SPA).
 
-  <h1>Built with AI Studio</h2>
+## Deployment Steps
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1.  **Push to GitHub**: Push your code to a GitHub repository.
+2.  **Import to Vercel**:
+    *   Log in to [Vercel](https://vercel.com).
+    *   Click **"Add New"** > **"Project"**.
+    *   Import your GitHub repository.
+3.  **Configure Project Settings**:
+    *   **Framework Preset**: Vercel should automatically detect **Vite**.
+    *   **Build Command**: `npm run build`
+    *   **Output Directory**: `dist`
+4.  **Environment Variables**:
+    *   If you are using any features that require an API key (like Gemini), add `GEMINI_API_KEY` in the **Environment Variables** section of your Vercel project settings.
+5.  **Deploy**: Click **"Deploy"**.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## What's Included for Vercel?
 
-</div>
+*   **`vercel.json`**: Configured to handle client-side routing. This ensures that refreshing the page on routes like `/book` or `/services` works correctly without 404 errors.
+*   **Vite Optimization**: The build process is already tuned for production-ready static assets.
